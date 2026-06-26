@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Moedas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card__header">
+      <h1>💱 Conversor de Moedas</h1>
+      <p class="subtitle">Cotações em tempo real via AwesomeAPI</p>
+    </header>
+
+    <form id="form" class="form" autocomplete="off">
+      <div class="field">
+        <label for="valor">Valor</label>
+        <input type="number" id="valor" placeholder="100" step="any" min="0" value="1" required>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="from">De</label>
+          <select id="from"></select>
+        </div>
+
+        <button type="button" id="swap" class="swap" title="Inverter moedas" aria-label="Inverter moedas">⇄</button>
+
+        <div class="field">
+          <label for="to">Para</label>
+          <select id="to"></select>
+        </div>
+      </div>
+
+      <button type="submit" id="btn" class="btn">Converter</button>
+    </form>
+
+    <section id="resultado" class="resultado" aria-live="polite"></section>
+  </main>
+
+  <footer class="rodape">
+    Desenvolvido por <a href="https://github.com/paulosardinha" target="_blank" rel="noopener">Paulo Sardinha</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
